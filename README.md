@@ -1,22 +1,23 @@
 # PowerBI-Sales-Analysis
-# SuperStore Sales Analysis & Forecasting Dashboard (Power BI)
+
+## SuperStore Sales Analysis & Forecasting Dashboard (Power BI)
 
 ## Overview
-This repository contains two Power BI dashboard projects focused on analyzing retail sales performance and forecasting future sales using historical data.
+This repository contains Power BI dashboard projects created as part of self-learning and hands-on practice in sales analytics and forecasting.
 
-The dashboards are built using a sample SuperStore dataset and demonstrate strong skills in data visualization, KPI analysis, and time-series forecasting.
+The dashboards are built using a sample SuperStore dataset and focus on understanding retail sales performance, KPI tracking, and time-series based forecasting using Power BI.
 
 ## Projects Included
 - My Project.pbix
 - Practice file.pbix
 
 ## Key Features
-- Interactive Power BI dashboards
-- KPI tracking: Total Sales, Revenue, Order Quantity, Average Shipping Time
+- Interactive Power BI dashboards for sales analysis
+- KPI tracking including Total Sales, Revenue, Order Quantity, and Average Shipping Time
 - Sales analysis by Year, Month, Region, State, and Category
-- Shipping mode and category-level insights
+- Insights based on shipping modes and product categories
 - Time-series based sales forecasting for upcoming periods
-- Business-focused insights for decision-making
+- Emphasis on deriving business insights from data visualizations
 
 ## Tools & Technologies
 - Power BI
@@ -26,18 +27,11 @@ The dashboards are built using a sample SuperStore dataset and demonstrate stron
 - Time Series Forecasting
 
 ## Dataset Information
-This project uses a sample SuperStore sales dataset.
+This project uses a sample SuperStore sales dataset for practice purposes.
 The original dataset source is currently unavailable, so data refresh may be disabled.
-The project is shared for learning, portfolio, and demonstration purposes.
+The repository is shared for learning, practice, and portfolio demonstration.
 
 ## Use Case
-This dashboard helps businesses understand sales trends, identify high-performing categories and regions, and forecast future sales to support planning and decision-making.
+This dashboard demonstrates how sales data can be analyzed to identify trends, monitor performance, and support basic forecasting for business planning.
 
-## Screenshots
-(Add dashboard screenshots here)
 
-## Note
-This project is recreated and customized for learning and portfolio purposes using an open-source retail dataset.
-
----
-⭐ If you find this project useful, feel free to star the repository.
